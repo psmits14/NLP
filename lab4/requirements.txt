@@ -1,0 +1,12 @@
+# PyTorch z CUDA instalujemy osobno: https://pytorch.org/get-started/locally/
+torch>=2.1
+pyvene==0.1.8
+transformers>=4.46,<5
+datasets>=3.0
+accelerate>=0.34
+numpy
+pandas
+matplotlib
+tqdm
+packaging
+ipykernel
